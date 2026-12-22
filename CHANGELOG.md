@@ -10,7 +10,7 @@ Eerdere wijzigingen (vóór oktober 2026) staan alleen in de git-geschiedenis.
 ## [Unreleased]
 
 ### Gewijzigd
-- Credits in de footer: mieras.xyz in plaats van allthis.digital.
+- Credits in de footer: "website by mieras.xyz" in plaats van "design + development allthis.digital".
 - Repo verhuisd van `astrobuildclub` naar `mieras`; links en bedrijf in README, `AGENTS.md` en `package.json` bijgewerkt.
 - Deploy-workflow volgens `_standards/DEPLOY.md`: features via PR naar `staging` (branch deploy op `staging--jdr2024.netlify.app`), gebundelde releases naar `main`. Branch protection op `staging`.
 - `netlify.toml`: geen build bij commits met alleen documentatie (`*.md` in de root, `.github/`). Markdown-content in `src/content/` start wel een build.
