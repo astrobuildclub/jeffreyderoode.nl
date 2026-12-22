@@ -1,7 +1,7 @@
 ---
 import { Image } from 'astro:assets';
 import type { ImageMetadata } from 'astro';
-import { getEntry } from 'astro:content';
+import { getEntry, render } from 'astro:content';
 import Carousel from '../components/Carousel.astro';
 
 interface Props {
@@ -11,7 +11,7 @@ interface Props {
 const { slug } = Astro.props;
 
 const entry = await getEntry('projects', slug);
-const { Content } = await entry.render();
+const { Content } = await render(entry);
 
 const { imgs: images, img_alts: imageAlts, role, type, title } = entry.data;
 
@@ -60,7 +60,6 @@ function getImageFromPath(imagePath: string): ImageMetadata | string {
 												src={optimizedImage}
 												alt={imageAlts[index] || entry.data.title}
 												width={800}
-												height={450}
 												widths={[400, 600, 800, 1200, 1600]}
 												sizes="(max-width: 768px) 50vw, 33vw"
 												format="avif"

@@ -14,7 +14,7 @@ import ProjectItem from './ProjectItem.astro';
 	{
 		projects.map((p, index) => (
 			<>
-				<ProjectItem slug={p.slug} />
+				<ProjectItem slug={p.id} />
 				{index === 2 && (
 					<div class="relative project__item empty-container overflow-hidden">
 						<div class="absolute w-full h-full -z-10 overflow-hidden ">
