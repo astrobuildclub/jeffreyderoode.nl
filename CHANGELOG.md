@@ -12,6 +12,7 @@ Eerdere wijzigingen (vóór oktober 2026) staan alleen in de git-geschiedenis.
 ### Gewijzigd
 - Deploy-workflow volgens `_standards/DEPLOY.md`: features via PR naar `staging` (branch deploy op `staging--jdr2024.netlify.app`), gebundelde releases naar `main`. Branch protection op `staging`.
 - `netlify.toml`: geen build bij commits met alleen documentatie (`*.md` in de root, `.github/`). Markdown-content in `src/content/` start wel een build.
+- `netlify.toml`: de regel voor het overslaan van builds vergelijkt nu ook met `HEAD^`, zodat een release niet ongemerkt wordt overgeslagen. Buildcommando is `npm ci && npm run build`.
 
 ### Onderhoud
 - `.github/dependabot.yml`: wekelijkse updates naar `staging`, gegroepeerd (Astro, minor/patch).
