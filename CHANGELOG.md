@@ -14,6 +14,9 @@ Eerdere wijzigingen (vóór oktober 2026) staan alleen in de git-geschiedenis.
 - `netlify.toml`: geen build bij commits met alleen documentatie (`*.md` in de root, `.github/`). Markdown-content in `src/content/` start wel een build.
 - `netlify.toml`: de regel voor het overslaan van builds vergelijkt nu ook met `HEAD^`, zodat een release niet ongemerkt wordt overgeslagen. Buildcommando is `npm ci && npm run build`.
 
+### Beveiliging
+- `npm audit fix` zonder grote upgrades: van 37 naar 12 meldingen. De rest vraagt een nieuwe major van Astro.
+
 ### Onderhoud
 - `.github/dependabot.yml`: wekelijkse updates naar `staging`, gegroepeerd (Astro, minor/patch).
 - `AGENTS.md`, `CLAUDE.md` en `CHANGELOG.md` toegevoegd; deploy-sectie in `README.md`.
