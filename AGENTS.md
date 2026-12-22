@@ -4,7 +4,7 @@ Instructies voor AI-agents (Claude Code, Cursor, Codex) en ontwikkelaars die aan
 Lees eerst `README.md` voor context en `CHANGELOG.md` voor recente wijzigingen.
 
 ## Project
-- Klant: Jeffrey de Roode · Bedrijf: All This · SLA: TODO
+- Klant: Jeffrey de Roode · Bedrijf: MIERAS · SLA: TODO
 - Stack: Astro 5, Tailwind, geen CMS, statisch, Node 22 (zie `.nvmrc`)
 
 ## Werkwijze
