@@ -26,6 +26,7 @@ Lees eerst `README.md` voor context en `CHANGELOG.md` voor recente wijzigingen.
 
 ## Projectspecifiek
 - `compressHTML: true` in `astro.config.mjs` laten staan: met de standaard van Astro 7 plakken de titels in de marquee aan elkaar.
+- `cssTarget` in `astro.config.mjs` laten staan: zonder die regel valt de responsive layout weg op iOS 16.3 en ouder.
 - Filmposters (`ProjectItem.astro`) alleen een `width` geven: met een `height` erbij snijdt Astro ze bij.
 - `FilmList.astro` haalt de films tijdens de build op bij een Google Apps Script. Mislukt dat, dan slaagt de build met een lege lijst. Controleer elke preview op de filmlijst.
 - Projecten staan als Markdown in `src/content/projects/`. Een wijziging daar start wel een Netlify-build (zie `ignore` in `netlify.toml`).

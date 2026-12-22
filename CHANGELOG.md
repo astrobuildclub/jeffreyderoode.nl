@@ -21,6 +21,7 @@ Eerdere wijzigingen (vóór oktober 2026) staan alleen in de git-geschiedenis.
 
 ### Onderhoud
 - Astro 5 → 7. Content collection via `src/content.config.ts` met de glob-loader. `compressHTML: true` houdt de oude omgang met spaties.
+- `cssTarget` ingesteld, zodat de responsive layout ook op iOS 15.4 tot en met 16.3 blijft werken.
 - Tailwind 3 draait rechtstreeks via PostCSS; `@astrojs/tailwind` ondersteunt Astro 6 en hoger niet.
 - Filmposters zonder vaste hoogte, zodat Astro ze niet bijsnijdt.
 - Kleine updates: autoprefixer, gsap, prettier en prettier-plugin-tailwindcss.
