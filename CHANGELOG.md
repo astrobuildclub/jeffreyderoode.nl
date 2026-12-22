@@ -17,7 +17,7 @@ Eerdere wijzigingen (vóór oktober 2026) staan alleen in de git-geschiedenis.
 - `netlify.toml`: de regel voor het overslaan van builds vergelijkt nu ook met `HEAD^`, zodat een release niet ongemerkt wordt overgeslagen. Buildcommando is `npm ci && npm run build`.
 
 ### Beveiliging
-- Van 37 naar 4 `npm audit`-meldingen, geen kritieke of hoge meer. De 4 (gemiddeld) zitten in `svgo` binnen Astro en hebben nog geen fix.
+- Van 37 naar 4 `npm audit`-meldingen, geen kritieke of hoge meer. De 4 (gemiddeld) zitten in `svgo` binnen Astro en hebben nog geen fix binnen Astro 7.
 
 ### Onderhoud
 - Astro 5 → 7. Content collection via `src/content.config.ts` met de glob-loader. `compressHTML: true` houdt de oude omgang met spaties.
@@ -26,4 +26,4 @@ Eerdere wijzigingen (vóór oktober 2026) staan alleen in de git-geschiedenis.
 - Kleine updates: autoprefixer, gsap, prettier en prettier-plugin-tailwindcss.
 - Ongebruikte pakketten verwijderd: motion, solid-js, scramble-text, shiki, postcss-value-parser.
 - `.github/dependabot.yml`: wekelijkse updates naar `staging`, gegroepeerd (Astro, minor/patch).
-- `AGENTS.md`, `CLAUDE.md` en `CHANGELOG.md` toegevoegd; deploy-sectie in `README.md`.
+- `AGENTS.md`, `CLAUDE.md` en `CHANGELOG.md` toegevoegd; secties voor stack, lokaal draaien en deploy in `README.md`.
