@@ -2,6 +2,21 @@
 
 Repo: [`mieras/jeffreyderoode.nl`](https://github.com/mieras/jeffreyderoode.nl) · Bedrijf: MIERAS
 
+## Stack
+
+- Astro 7, statisch, zonder CMS. Node 22 (zie `.nvmrc`), minimaal 22.23.4.
+- Tailwind 3 via PostCSS: `postcss.config.mjs`, `tailwind.config.mjs` en `src/styles/tailwind.css`.
+- GSAP voor animaties, Swiper voor de carrousels.
+- Projecten staan als Markdown in `src/content/projects/`, met het schema in `src/content.config.ts`.
+- De filmlijst komt tijdens de build uit een Google Apps Script (`src/components/FilmList.astro`).
+
+## Lokaal draaien
+
+```bash
+npm ci
+npm run dev
+```
+
 ## Deploy
 
 ### Branches
