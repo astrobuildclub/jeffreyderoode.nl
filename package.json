@@ -2,6 +2,7 @@
   "name": "jeffreyderoode.nl",
   "type": "module",
   "version": "0.0.1",
+  "repository": "github:mieras/jeffreyderoode.nl",
   "scripts": {
     "dev": "astro dev",
     "start": "astro dev",
